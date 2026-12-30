@@ -9,7 +9,7 @@ Your task is to build a mini e-commerce app with two pages:
 
 ## Goals
 
-- Make an API call to "https://api.escuelajs.co/api/v1/products" in order to get a list of products.  
+- Make an API call to "https://api.escuelajs.co/api/v1/products" in order to get a list of products.  (Alternatively, you can start from scratch or use your own data)
 - Allow users to add products to a cart and view them on a separate page
 - Track quantity if a product is added more than once
 - Show the total cost of items in the cart
