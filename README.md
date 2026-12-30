@@ -21,7 +21,7 @@ Your task is to build a mini e-commerce app with two pages:
 You're free to organize your files however you like, but you’ll likely want:
 - Reusable components (e.g. `ProductCard`, `CartItem`)
 - Pages for Home and Cart
-- Shared state between pages (use `App.jsx` to lift state or Context or Redux)
+- Shared state between pages (use `App.jsx` to lift state or Context)
 
 Good luck!
 
@@ -36,6 +36,6 @@ Good luck!
 - Use bootstrap icons like react-bootstrap-icons (or any other library with icons) [(react-bootstrap-icons)](https://github.com/ismamz/react-bootstrap-icons)
 - Include an Order History page that shows all previous orders made
 - Display a cart item count in the header
-- Redo the cart with Context and Redux (potentially create a serparate app for each!)
+- Redo the cart with Context if you hadn't used it prior.  Look into other State Management tools like Redux and try completing the app with that instead.
 - Look into having Stripe integration (or any 3rd party service that will simulate an actual payment)
 - Look into advanced styling (Tailwind or any other CSS library)
